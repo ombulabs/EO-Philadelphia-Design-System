@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-15T18:03:17Z"
+ },
+ "title": "EO Philadelphia Design System",
+ "namespace": "EOPhiladelphia",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "l",
+   "order": [
+    "eo-philadelphia-inverse.png",
+    "eo-short-logo-color.png",
+    "eo-short-logo-inverse.png",
+    "eo-primary-logo-color.png",
+    "eo-primary-logo-inverse.png",
+    "eo-circle-icon-color.png"
+   ],
+   "files": {
+    "eo-philadelphia-inverse.png": {
+     "name": "eo-philadelphia-inverse.png",
+     "blob": "366ff57fd70def3ff54a05f7dc9f3131",
+     "size": 129667,
+     "type": "image/png"
+    },
+    "eo-short-logo-color.png": {
+     "name": "eo-short-logo-color.png",
+     "blob": "47203854f34f3b76d514fc1dc7649697",
+     "size": 62071,
+     "type": "image/png"
+    },
+    "eo-short-logo-inverse.png": {
+     "name": "eo-short-logo-inverse.png",
+     "blob": "f0e149d133fae5c34b992272cac270d2",
+     "size": 61047,
+     "type": "image/png"
+    },
+    "eo-primary-logo-color.png": {
+     "name": "eo-primary-logo-color.png",
+     "blob": "c55102d8457ac5f682577bcfb4ff3432",
+     "size": 229195,
+     "type": "image/png"
+    },
+    "eo-primary-logo-inverse.png": {
+     "name": "eo-primary-logo-inverse.png",
+     "blob": "b8dbbbea7e075106f5e350ced99db2c7",
+     "size": 206094,
+     "type": "image/png"
+    },
+    "eo-circle-icon-color.png": {
+     "name": "eo-circle-icon-color.png",
+     "blob": "9315105f959367c1a679786e22ecb057",
+     "size": 62230,
+     "type": "image/png"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Ernesto",
+  "at": "2026-12-15T18:03:17Z",
+  "via": "Cowork",
+  "note": "Created from the EO Philadelphia brand guide, logos and the 2026 holiday postcard"
+ }
+}
