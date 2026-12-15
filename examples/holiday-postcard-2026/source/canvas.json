@@ -1,0 +1,59 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-11T19:12:48Z"
+ },
+ "title": "EO Philadelphia Holiday Postcard",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 672,
+   "h": 480,
+   "title": "Front (7 \u00d7 5 in)"
+  },
+  "Back.dc.html": {
+   "x": 752,
+   "y": 0,
+   "w": 672,
+   "h": 480,
+   "title": "Back (7 \u00d7 5 in)"
+  },
+  "Slide.dc.html": {
+   "x": 0,
+   "y": 600,
+   "w": 1920,
+   "h": 1080,
+   "title": "Events slide (16:9)"
+  },
+  "A4.dc.html": {
+   "x": 2000,
+   "y": 600,
+   "w": 794,
+   "h": 1123,
+   "title": "Events one-pager (A4)",
+   "paper": "a4"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Back.dc.html",
+  "Slide.dc.html",
+  "A4.dc.html"
+ ],
+ "notes": {},
+ "designSystems": [
+  {
+   "title": "EO Tech IG Design System",
+   "namespace": "eo-tech-ig",
+   "artifact": "https://claude.ai/code/artifact/0ef10e28-0685-4798-abbb-ab6dcd345113",
+   "version": "1794946951-e643",
+   "copiedAt": "2026-12-11T19:12:48Z"
+  }
+ ]
+}
